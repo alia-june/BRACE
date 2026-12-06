@@ -1,15 +1,15 @@
 # Getting started
 
+Start with the [BRACE HOWTO](../HOWTO.md) for setup, integrity checks, expected demonstration output, synthetic envelope construction and fault experiments, regression partitions and troubleshooting.
+
 Python 3.13.5 (tested), standard library only; Linux for the documented process-limit experiments. Work in an isolated disposable checkout. No real or sensitive cargo. Do not run an unknown `.brc` as a program.
 
-From the candidate root:
+From the repository root:
 
 ```sh
 sha256sum -c SHA256SUMS
 python -B examples/demo.py
-python -B tools/run_regression.py
+python -B tools/run_regression.py boundary
 ```
 
-The example loads a static synthetic envelope, compares it with the expected digest, returns decoded bytes in memory, and demonstrates a damaged structure, a recovered candidate, and no authority. It does not write cargo or repair originals. The expected digest ships with the example and is not an independent production trust source. The regression runner copies the curated source to a temporary directory, runs five D12 partitions, compares the exact expected counts and returns nonzero on unexpected results. Tests write only their disposable copies. A full run may take several minutes depending on host. See REPRODUCIBILITY for evidence and limits.
-
-If a host imposes a shorter command window, run each partition separately: `python -B tools/run_regression.py 1` (then `2`, `4`, `8`, `boundary`). Do not credit a partition without its complete report.
+Run the remaining partitions separately with `python -B tools/run_regression.py 1` (then `2`, `4`, `8`) or invoke the runner without arguments for all five partitions. The complete expected count is 4,747. The sample is a single synthetic BBJ envelope, not a general-purpose distributed `.brc` package. The expected digest is a fixture value, not independently issued trust. See [REPRODUCIBILITY](REPRODUCIBILITY.md) and [LIMITATIONS](LIMITATIONS.md) for evidence and qualification boundaries.
