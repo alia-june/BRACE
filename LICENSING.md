@@ -1,0 +1,5 @@
+# Licensing policy — configuration accepted
+
+On 2026-12-06 the Operator accepted Apache-2.0 for the original BRACE implementation, the experimental research classification, `.brc` designation and GitHub private vulnerability reporting. The full Apache License, Version 2.0, is included in `LICENSE` for the intended release. This is a private release candidate; the license grant is prepared for authorized release of material for which the rights holder can grant it. No separate documentation license has been selected. No third-party or external architectural material is relicensed. No invented ownership attribution or copyright notice has been added.
+
+Before publication, the rights holder must confirm source provenance, ownership, applicable notices and rights to distribute every included item, including documentation and evidence. The selection does not establish those facts. Any conflicting third-party terms must be resolved or the material excluded. Do not redistribute this private candidate. The accepted license selection is not a production or publication clearance.

@@ -1,0 +1,29 @@
+{
+  "seed": 20261203,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "cases": 68,
+  "counts": {
+    "clean_status": 24,
+    "record_coverage": 68,
+    "policy_coverage": 68,
+    "candidate": 68,
+    "primary_independent": 68,
+    "denial": 68,
+    "budget": 68,
+    "quarantine": 68,
+    "scope_oracle": 544,
+    "cargo_oracle": 544,
+    "dependency_hold": 68,
+    "one_carrier_quarantine": 42,
+    "all_redundant_scopes_survive": 42,
+    "d11_coarse_comparison": 6,
+    "budget_localization": 2,
+    "budget_peer_recovery": 2
+  },
+  "total": 1750,
+  "matched": 1750,
+  "failures": [],
+  "single_carrier_fault_surviving_scopes": 336,
+  "single_carrier_fault_full_candidates": 42,
+  "actual_d11_coarse_comparisons": 6
+}

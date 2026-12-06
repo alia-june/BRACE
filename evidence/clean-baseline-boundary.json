@@ -1,0 +1,28 @@
+{
+  "seed": 20261203,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "cases": 8,
+  "counts": {
+    "unique_loss_localized": 1,
+    "unique_loss_cargo": 1,
+    "subprocess_match": 3,
+    "record_coverage": 3,
+    "policy_coverage": 3,
+    "candidate": 3,
+    "primary_independent": 3,
+    "denial": 3,
+    "budget": 3,
+    "quarantine": 3,
+    "scope_oracle": 13,
+    "cargo_oracle": 13,
+    "dependency_hold": 3,
+    "actual_subprocess_timeout": 3,
+    "policy_binding_independent": 1
+  },
+  "total": 59,
+  "matched": 59,
+  "failures": [],
+  "single_carrier_fault_surviving_scopes": 0,
+  "single_carrier_fault_full_candidates": 0,
+  "actual_d11_coarse_comparisons": 0
+}

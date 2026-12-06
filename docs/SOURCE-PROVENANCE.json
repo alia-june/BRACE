@@ -1,0 +1,70 @@
+{
+  "baseline": "BBJ-H03-D12",
+  "selection": "runtime import chain and final D12 hammer only; original bytes retained; private archives and previous pass source excluded",
+  "files": [
+    {
+      "path": "source/BBJ-H03-D12/BBJ-H03-D11/BBJ-H03-D10/BBJ-H03-D9/BBJ-H03-D8/d7-original/d6-original/coverage.py",
+      "sha256": "2f93d5e7ae66c9dc526c9885061db0a1c5580d816ea9e246a38c8fd1cd1075ec"
+    },
+    {
+      "path": "source/BBJ-H03-D12/BBJ-H03-D11/BBJ-H03-D10/BBJ-H03-D9/BBJ-H03-D8/d7-original/d6-original/damage.py",
+      "sha256": "f0fc71b17951350fea46dc62225ab599d5b5fb1663e87113a85b790929a8ab6a"
+    },
+    {
+      "path": "source/BBJ-H03-D12/BBJ-H03-D11/BBJ-H03-D10/BBJ-H03-D9/BBJ-H03-D8/d7-original/d6-original/dependency.py",
+      "sha256": "4fe1f0c5ffc2b300a18acec646f733fc1fb308b2b8ba6b4f79a04abe5b3b6e16"
+    },
+    {
+      "path": "source/BBJ-H03-D12/BBJ-H03-D11/BBJ-H03-D10/BBJ-H03-D9/BBJ-H03-D8/d7-original/d6-original/distributed.py",
+      "sha256": "1441a46a99c0a5233e1202ac706b6fb7f611bbc9437a64f0c645d77aa15f355d"
+    },
+    {
+      "path": "source/BBJ-H03-D12/BBJ-H03-D11/BBJ-H03-D10/BBJ-H03-D9/BBJ-H03-D8/d7-original/d6-original/h01.py",
+      "sha256": "2520cef3a76ad04d9e09d9101f3d130a7f26793b71557d86e67bfd18ec7dafff"
+    },
+    {
+      "path": "source/BBJ-H03-D12/BBJ-H03-D11/BBJ-H03-D10/BBJ-H03-D9/BBJ-H03-D8/d7-original/d6-original/salvage.py",
+      "sha256": "3548f84d019de45a0ba0d9044574fea6ce28b1c2c059faf88acf926e9a57d568"
+    },
+    {
+      "path": "source/BBJ-H03-D12/BBJ-H03-D11/BBJ-H03-D10/BBJ-H03-D9/BBJ-H03-D8/d7-original/d6-original/scopes.py",
+      "sha256": "1c2b056ab244d5e08394bb7ca5a8599422d947783385c31577417b936d20f6cf"
+    },
+    {
+      "path": "source/BBJ-H03-D12/BBJ-H03-D11/BBJ-H03-D10/BBJ-H03-D9/BBJ-H03-D8/d7-original/trust_binding.py",
+      "sha256": "848582e417d9309248c71d66d8c7ed8027c27e6e5bea0a386a80b97f4fd043e7"
+    },
+    {
+      "path": "source/BBJ-H03-D12/BBJ-H03-D11/BBJ-H03-D10/BBJ-H03-D9/BBJ-H03-D8/recovery.py",
+      "sha256": "893d04ee13fe7951f4a0a9e498e46cf777db388c9730a2c673676b973e1a7530"
+    },
+    {
+      "path": "source/BBJ-H03-D12/BBJ-H03-D11/BBJ-H03-D10/BBJ-H03-D9/profiles.py",
+      "sha256": "4df1c6e46fdbdcc2f44eafe9482fc66a259727aba001b77aea9dfdb2c7b2d3fe"
+    },
+    {
+      "path": "source/BBJ-H03-D12/BBJ-H03-D11/BBJ-H03-D10/BBJ-H03-D9/semantic.py",
+      "sha256": "6516b4ec69aaccf6e97d60e96e9f297cdd83695eb819192ea0e417c3fea08eae"
+    },
+    {
+      "path": "source/BBJ-H03-D12/BBJ-H03-D11/BBJ-H03-D10/integration.py",
+      "sha256": "04df3597683eec1f6977571dcf8d8b21f5436aa3b873f11ff245c2719bd8047e"
+    },
+    {
+      "path": "source/BBJ-H03-D12/BBJ-H03-D11/completeness.py",
+      "sha256": "8eb1d178e2b5515104894e097682ccdc5d179a911a554a3544d9500b23713e6a"
+    },
+    {
+      "path": "source/BBJ-H03-D12/hammer.py",
+      "sha256": "80e7a5159b24482abc118459695a408a8c9aa0fcb024487a08f54f846ce047f3"
+    },
+    {
+      "path": "source/BBJ-H03-D12/localized.py",
+      "sha256": "ed17382d1eb53e7800494063e136de8556213a6ed18888d5ab46acdc8648b821"
+    },
+    {
+      "path": "source/BBJ-H03-D12/worker.py",
+      "sha256": "50719b1074ff784dffeb81d5e77692fe5073fbfc20faaa3ec6daf31c2033a892"
+    }
+  ]
+}

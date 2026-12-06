@@ -1,0 +1,18 @@
+{
+  "project": "BRACE",
+  "release": "v0.1.0-research",
+  "candidate": "RC2",
+  "accepted_date": "2026-12-06",
+  "classification": "experimental research",
+  "extension": ".brc",
+  "representation": "BBJ",
+  "implementation_license": "Apache-2.0",
+  "license_selection": "ACCEPTED",
+  "provenance_clearance": "PENDING",
+  "documentation_license": "NOT_SELECTED",
+  "security_reporting": "GitHub private vulnerability reporting",
+  "reporting_enabled_verified": false,
+  "publication": "LOCKED",
+  "production": "LOCKED",
+  "runtime_changed": false
+}
